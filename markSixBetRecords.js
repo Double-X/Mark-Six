@@ -7957,5 +7957,47 @@ const BET_RECORDS = [
                 strategy: "partitionModuloMostFrequentPowerOverOldest_Special-5"
             }
         }
+    ],
+    [
+        "01/12/2026",
+        {
+            control: {
+                numbers: ["8", "21", "25", "35", "40", "48"],
+                strategy: "random"
+            },
+            mostNetGain: {
+                numbers: ["1", "7", "17", "18", "23", "40"],
+                strategy: "partitionModuloMostFrequentPowerOverOldest_Special-5"
+            },
+            mostPositivePriceResultCountSum: {
+                numbers: ["12", "18", "28", "30", "32", "34"],
+                strategy: "mostWeightedFrequent"
+            },
+            mostBiggerPriceResultCountSum: {
+                numbers: ["1", "7", "17", "18", "23", "40"],
+                strategy: "partitionModuloMostFrequentPowerOverOldest_Special-5"
+            }
+        }
+    ],
+    [
+        "03/12/2026",
+        {
+            control: {
+                numbers: ["13", "22", "23", "29", "37", "41"],
+                strategy: "random"
+            },
+            mostNetGain: {
+                numbers: ["1", "7", "9", "11", "33", "38"],
+                strategy: "partitionModuloMostFrequentPowerOverOldest_Special-5"
+            },
+            mostPositivePriceResultCountSum: {
+                numbers: ["7", "11", "28", "30", "32", "34"],
+                strategy: "mostWeightedFrequent"
+            },
+            mostBiggerPriceResultCountSum: {
+                numbers: ["1", "7", "9", "11", "33", "38"],
+                strategy: "partitionModuloMostFrequentPowerOverOldest_Special-5"
+            }
+        }
     ]
 ];
